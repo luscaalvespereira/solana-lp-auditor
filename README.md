@@ -1,4 +1,4 @@
-# Solana LP Risk & Impermanent Loss Auditor
+# PoolSight — Solana LP Risk & Impermanent Loss Auditor
 
 > **Data by CoinGecko API** | Hackathon Long Tail (CoinGecko API x Superteam Solana)
 

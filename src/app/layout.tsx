@@ -1,7 +1,7 @@
 import React from 'react';
 
 export const metadata = {
-  title: 'Long Tail — CoinGecko × Solana Hackathon',
+  title: 'PoolSight — Solana LP Risk & Impermanent Loss Auditor',
   description: 'Data by CoinGecko API on Solana',
 };
 
